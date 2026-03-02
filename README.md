@@ -49,4 +49,4 @@ Tous les conteneurs passent à l'état "healthy".
 Commande : `docker-compose ps`
 
 ## Captures d'Écran
-(À ajouter par l'étudiant selon les instructions du Lab : `docker-compose ps`, `docker network ls`, `docker volume ls`, interface, etc.)
+(À ajouter selon les instructions du Lab : `docker-compose ps`, `docker network ls`, `docker volume ls`, interface, etc.)
